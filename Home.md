@@ -1,1 +1,1 @@
-Welcome to the NARESH-VEKTA- wiki!
+Welcome to the NARESH-VEKTA GENERAL STORE 
